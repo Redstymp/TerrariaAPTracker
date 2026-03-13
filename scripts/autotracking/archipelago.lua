@@ -80,38 +80,13 @@ function onClear(slotData)
         end
     end
 
-    Tracker:FindObjectForCode("achievements_none").Active = false
-    Tracker:FindObjectForCode("achievements_exclude_fishing").Active = false
-    Tracker:FindObjectForCode("achievements_exclude_grindy").Active = false
-    Tracker:FindObjectForCode("achievements_all").Active = false
+    Tracker:FindObjectForCode("achievements_early").Active = slotData['early_achievements'] == 1
+    Tracker:FindObjectForCode("achievements_normal").Active = slotData['normal_achievements'] == 1
+    Tracker:FindObjectForCode("achievements_grindy").Active = slotData['grindy_achievements'] == 1
+    Tracker:FindObjectForCode("achievements_fishing").Active = slotData['fishing_achievements'] == 1
 
-    if slotData['achievements'] then
-        local achievementValue = slotData['achievements']
-        local achievementTrackerKey = nil
-
-        if achievementValue == 0 then
-            achievementTrackerKey = "achievements_none"
-        elseif achievementValue == 1 then
-            achievementTrackerKey = "achievements_exclude_grindy"
-        elseif achievementValue == 2 then
-            achievementTrackerKey = "achievements_exclude_fishing"
-        elseif achievementValue == 3 then
-            achievementTrackerKey = "achievements_all"
-        end
-
-        if achievementTrackerKey then
-            local achievementTrackerObject = Tracker:FindObjectForCode(achievementTrackerKey)
-            achievementTrackerObject.Active = true
-        end
-    end
-
-    Tracker:FindObjectForCode("deathlink").Active = false
-
-    if slotData['deathlink'] == true then
-        Tracker:FindObjectForCode("deathlink").Active = true
-    end
+    Tracker:FindObjectForCode("deathlink").Active = slotData['deathlink'] == true
 end
-
 
 function onItem(index, itemId, itemName, playerNumber)
     if index <= CURRENT_INDEX then

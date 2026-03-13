@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+
+* Altered mapping logic to Correctly Display Killed Bosses.
+* Mapping of achievements altered
+
 ## 0.1.5
 
 * Fix Slayer of Worlds achievement logical requirements

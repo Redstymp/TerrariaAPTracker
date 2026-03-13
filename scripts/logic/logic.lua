@@ -36,12 +36,16 @@ function hasGoalOfAtLeastZenith()
     return has("goal_zenith")
 end
 
-function hasAchievements()
-    return has("achievements_exclude_grindy") or has("achievements_exclude_fishing") or has("achievements_all")
+function hasEarlyAchievements()
+    return has("achievements_early")
+end
+
+function hasNormalAchievements()
+    return has("achievements_normal")
 end
 
 function hasAchievementsGrindy()
-    return has("achievements_exclude_fishing") or has("achievements_all")
+    return not(has("achievements_exclude_grindy"))
 end
 
 function hasAchievementsFishing()
