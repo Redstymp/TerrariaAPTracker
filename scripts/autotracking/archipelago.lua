@@ -12,7 +12,6 @@ function onClear(slotData)
     for _, layoutLocationPath in pairs(LOCATION_MAPPING) do
         if layoutLocationPath[1] then
             local layoutLocationObject = Tracker:FindObjectForCode(layoutLocationPath[1])
-
             if layoutLocationObject then
                 if layoutLocationPath[1]:sub(1, 1) == "@" then
                     layoutLocationObject.AvailableChestCount = layoutLocationObject.ChestCount

@@ -45,9 +45,9 @@ function hasNormalAchievements()
 end
 
 function hasAchievementsGrindy()
-    return not(has("achievements_exclude_grindy"))
+    return has("achievements_grindy")
 end
 
 function hasAchievementsFishing()
-    return has("achievements_all")
+    return has("achievements_fishing")
 end

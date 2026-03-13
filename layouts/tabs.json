@@ -10,7 +10,15 @@
                         "terraria"
                     ]
                 }
+            },
+          {
+            "title": "Calamity",
+            "content": {
+              "type": "map",
+              "maps": [
+              ]
             }
+          }
         ]
     }
 }

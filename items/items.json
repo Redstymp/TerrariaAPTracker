@@ -1,93 +1,99 @@
 [
     {
+      "name": "Post-King Slime",
+      "type": "toggle",
+      "img": "/images/items/post_king_slime.png",
+      "codes": "Post-King Slime"
+    },
+    {
         "name": "Post-Eye of Cthulhu",
         "type": "toggle",
         "img": "/images/items/post_eye_of_cthulhu.png",
-        "codes": "post_eye_of_cthulhu"
+        "codes": "Post-Eye of Cthulhu"
     },
     {
         "name": "Post-Evil Boss",
         "type": "toggle",
         "img": "/images/items/post_evil_boss.png",
-        "codes": "post_evil_boss"
+        "codes": "Post-Evil Boss"
     },
     {
         "name": "Post-Goblin Army",
         "type": "toggle",
         "img": "/images/items/post_goblin_army.png",
-        "codes": "post_goblin_army"
+        "codes": "Post-Goblin Army"
     },
     {
         "name": "Post-Queen Bee",
         "type": "toggle",
         "img": "/images/items/post_queen_bee.png",
-        "codes": "post_queen_bee"
+        "codes": "Post-Queen Bee"
     },
     {
         "name": "Post-Skeletron",
         "type": "toggle",
         "img": "/images/items/post_skeletron.png",
-        "codes": "post_skeletron"
+        "codes": "Post-Skeletron"
     },
     {
         "name": "Hardmode",
         "type": "toggle",
         "img": "/images/items/hardmode.png",
-        "codes": "hardmode"
+        "codes": "Hardmode"
     },
     {
         "name": "Post-The Twins",
         "type": "toggle",
         "img": "/images/items/post_the_twins.png",
-        "codes": "post_the_twins"
+        "codes": "Post-The Twins"
     },
     {
         "name": "Post-The Destroyer",
         "type": "toggle",
         "img": "/images/items/post_the_destroyer.png",
-        "codes": "post_the_destroyer"
+        "codes": "Post-The Destroyer"
     },
     {
         "name": "Post-Skeletron Prime",
         "type": "toggle",
         "img": "/images/items/post_skeletron_prime.png",
-        "codes": "post_skeletron_prime"
+        "codes": "Post-Skeletron Prime"
     },
     {
         "name": "Post-Pirate Invasion",
         "type": "toggle",
         "img": "/images/items/post_pirate_invasion.png",
-        "codes": "post_pirate_invasion"
+        "codes": "Post-Pirate Invasion"
     },
     {
         "name": "Post-Plantera",
         "type": "toggle",
         "img": "/images/items/post_plantera.png",
-        "codes": "post_plantera"
+        "codes": "Post-Plantera"
     },
     {
         "name": "Post-Golem",
         "type": "toggle",
         "img": "/images/items/post_golem.png",
-        "codes": "post_golem"
+        "codes": "Post-Golem"
     },
     {
         "name": "Post-Empress of Light",
         "type": "toggle",
         "img": "/images/items/post_empress_of_light.png",
-        "codes": "post_empress_of_light"
+        "codes": "Post-Empress of Light"
     },
     {
         "name": "Post-Lunatic Cultist",
         "type": "toggle",
         "img": "/images/items/post_lunatic_cultist.png",
-        "codes": "post_lunatic_cultist"
+        "codes": "Post-Lunatic Cultist"
     },
     {
         "name": "Post-Moon Lord",
         "type": "toggle",
         "img": "/images/items/post_moon_lord.png",
-        "codes": "post_moon_lord"
+        "codes": "Post-Moon Lord"
     },
     {
         "name": "Goal: Mechanical Bosses",
@@ -132,28 +138,28 @@
         "codes": "goal_zenith"
     },
     {
-        "name": "Achievements: None",
+        "name": "Achievements: Early",
         "type": "toggle",
-        "img": "/images/settings/achievements_none.png",
-        "codes": "achievements_none"
+        "img": "/images/settings/achievements_early.png",
+        "codes": "achievements_early"
     },
     {
-        "name": "Achievements: Exclude Fishing",
+        "name": "Achievements: Normal",
         "type": "toggle",
-        "img": "/images/settings/achievements_exclude_fishing.png",
-        "codes": "achievements_exclude_fishing"
+        "img": "/images/settings/achievements_normal.png",
+        "codes": "achievements_normal"
     },
     {
-        "name": "Achievements: Exclude Grindy",
+        "name": "Achievements: Grindy",
         "type": "toggle",
-        "img": "/images/settings/achievements_exclude_grindy.png",
-        "codes": "achievements_exclude_grindy"
+        "img": "/images/settings/achievements_grindy.png",
+        "codes": "achievements_grindy"
     },
     {
-        "name": "Achievements: All",
+        "name": "Achievements: Fishing",
         "type": "toggle",
-        "img": "/images/settings/achievements_all.png",
-        "codes": "achievements_all"
+        "img": "/images/settings/achievements_fishing.png",
+        "codes": "achievements_fishing"
     },
     {
         "name": "Deathlink",

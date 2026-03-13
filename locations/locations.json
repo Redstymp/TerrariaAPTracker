@@ -81,7 +81,7 @@
                 ]
             },
             {
-                "name": "Old One's Army (Tier 1)",
+                "name": "Old One's Army Tier 1",
                 "map_locations": [
                     {
                         "map": "terraria",
@@ -93,7 +93,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Old One's Army (Tier 1)",
+                        "name": "Old One's Army Tier 1",
                         "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses"],
                         "access_rules": ["post_evil_boss"]
                     }
@@ -293,7 +293,7 @@
                 ]
             },
             {
-                "name": "Old One's Army (Tier 2)",
+                "name": "Old One's Army Tier 2",
                 "map_locations": [
                     {
                         "map": "terraria",
@@ -305,7 +305,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Old One's Army (Tier 2)",
+                        "name": "Old One's Army Tier 2",
                         "visibility_rules": ["$hasGoalOfAtLeastPlantera"],
                         "access_rules": [
                             "hardmode,post_evil_boss,post_the_twins",
@@ -359,7 +359,7 @@
                 ]
             },
             {
-                "name": "Old One's Army (Tier 3)",
+                "name": "Old One's Army Tier 3",
                 "map_locations": [
                     {
                         "map": "terraria",
@@ -371,7 +371,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Old One's Army (Tier 3)",
+                        "name": "Old One's Army Tier 3",
                         "visibility_rules": ["$hasGoalOfAtLeastEmpressOfLight"],
                         "access_rules": ["hardmode,post_evil_boss,post_golem"]
                     }
@@ -1778,7 +1778,7 @@
                 "sections": [
                     {
                         "name": "Equip a pair of wings.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses, $hasNormalAchievements"],
                         "access_rules": ["[hardmode]"]
                     }
                 ]
@@ -1797,7 +1797,7 @@
                 "sections": [
                     {
                         "name": "Defeat the Dreadnautilus, murderous mollusk lurking beneath the surface of the sanguine seas.",
-                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses,$hasNormalAchievements"],
+                        "visibility_rules": ["$hasGoalOfAtLeastMechanicalBosses, $hasNormalAchievements"],
                         "access_rules": ["hardmode"]
                     }
                 ]
